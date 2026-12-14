@@ -1,7 +1,6 @@
 import re
 from typing import Optional
 
-import telegram
 from telegram import InlineKeyboardMarkup, Message, Chat
 from telegram import Update
 from telegram.constants import ParseMode, MessageLimit

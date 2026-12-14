@@ -68,7 +68,7 @@ async def ban(update: Update, context: ContextTypes.DEFAULT_TYPE) -> str:
         except BadRequest as excp:
             if excp.message == "Reply message not found":
                 # Do not reply
-                await message.reply_text('Banned!', quote=False)
+                await message.reply_text('Banned!', do_quote=False)
                 return log
             else:
                 LOGGER.warning(update)
@@ -95,7 +95,7 @@ async def ban(update: Update, context: ContextTypes.DEFAULT_TYPE) -> str:
         except BadRequest as excp:
             if excp.message == "Reply message not found":
                 # Do not reply
-                await message.reply_text('Banned!', quote=False)
+                await message.reply_text('Banned!', do_quote=False)
                 return log
             else:
                 LOGGER.warning(update)
@@ -178,7 +178,7 @@ async def temp_ban(update: Update, context: ContextTypes.DEFAULT_TYPE) -> str:
     except BadRequest as excp:
         if excp.message == "Reply message not found":
             # Do not reply
-            await message.reply_text("Banned! User will be banned for {}.".format(time_val), quote=False)
+            await message.reply_text("Banned! User will be banned for {}.".format(time_val), do_quote=False)
             return log
         else:
             LOGGER.warning(update)
@@ -340,7 +340,7 @@ async def unban(update: Update, context: ContextTypes.DEFAULT_TYPE) -> str:
         except BadRequest as excp:
             if excp.message == "Reply message not found":
                 # Do not reply
-                await message.reply_text("Unbanned!", quote=False)
+                await message.reply_text("Unbanned!", do_quote=False)
                 return log
             else:
                 LOGGER.warning(update)
